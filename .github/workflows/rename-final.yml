@@ -1,0 +1,17 @@
+name: Rename final supplements zip
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  rename:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rename zip
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git mv -f dxn-supplements-final2.zip dxn-supplements.zip
+          git commit -m "استبدال dxn-supplements.zip بالنسخة النهائية الأحدث للرجال والنساء"
+          git push
