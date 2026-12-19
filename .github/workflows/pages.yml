@@ -29,6 +29,7 @@ jobs:
               cp -a "$d"/. site/
             fi
           fi
+          if [ -f index.html ]; then cp -f index.html site/; fi
           ls -la site
       - uses: actions/configure-pages@v5
         with:
