@@ -30,7 +30,7 @@ jobs:
             fi
           fi
           if [ -f index.html ]; then cp -f index.html site/; fi
-          cp -f og2.jpg site/
+          cp -f og2.jpg site/; cp -f video9-morinzhi.mp4 site/; cp -f poster9-morinzhi.jpg site/
           ls -la site
       - uses: actions/configure-pages@v5
         with:
