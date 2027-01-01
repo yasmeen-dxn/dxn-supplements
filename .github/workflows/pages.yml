@@ -31,7 +31,7 @@ jobs:
           fi
           if [ -f index.html ]; then cp -f index.html site/; fi
           cp -f og2.jpg site/; cp -f video9-morinzhi.mp4 site/; cp -f poster9-morinzhi.jpg site/; cp -f video10-khamasi.mp4 site/; cp -f poster10-khamasi.jpg site/; cp -f video11.mp4 site/; cp -f poster11.jpg site/
-          cp -f video12.mp4 site/; cp -f poster12.jpg site/; ls -la site
+          cp -f video12.mp4 site/; cp -f poster12.jpg site/; cp -f video13.mp4 site/; cp -f poster13.jpg site/; ls -la site
       - uses: actions/configure-pages@v5
         with:
           enablement: true
